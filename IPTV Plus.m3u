@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://epg.io.vn/epgc.xml"
 
-# Update 29.11.2026
+# Update 30.11.2026
 
 #EXTINF:-1 tvg-id="antvhd" group-title="Thiết Yếu" tvg-logo="https://i.ibb.co/MxSvhSD8/antv.png",ANTV HD
 https://rg.pipitv.top/antv
@@ -15,3 +15,5 @@ https://rg.pipitv.top/vtv2
 https://rg.pipitv.top/vtv3
 #EXTINF:-1 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://i.ibb.co/x8gqvS0J/vtv4.png",VTV4 HD
 https://rg.pipitv.top/vtv4
+#EXTINF:-1 tvg-id="vtv5hd" group-title="VTV" tvg-logo="https://i.ibb.co/nMC9GWZX/vtv5.png",VTV5 HD
+https://rg.pipitv.top/vtv5
